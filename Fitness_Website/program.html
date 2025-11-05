@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Program - Fitness Website</title>
+    <link rel="stylesheet" href="fitness.css">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <img src="fitness_image/logo.png" alt="Logo of fitness image" class="logo">
+
+        <nav class="navbar">
+            <ul>
+                <li><a href="home1.html">Home</a></li>
+                <li><a href="" class="active">Programs</a></li>
+                <li><a href="tracking.html">Tracking</a></li>
+                <li><a href="subscription.html">Subscriptions</a></li>
+                <li><a href="blogs.html">Blogs</a></li>
+                <li><a href="contact.html">Contact us</a></li>
+            </ul>
+        </nav>
+
+        <div class="user-details">
+            <div class="profile-menu">
+                <img src="fitness_image/user.png" alt="user" class="user-profile" onclick="toggleMenu()">
+
+                <div class="dropdown" id="dropdownMenu">
+                    <h3>My Accounts</h3>
+                    <a href="personal-information.html">Personal Information</a>
+                    <a href="startprogram.html">My Program</a>
+                    <a href="password.html">Password Manager</a>
+                    <a href="logout.html">Logout</a>
+                </div>
+            </div>
+            <a href="wishlist.html" class="icon1"><i class="fa-regular fa-heart"></i></a>
+            <div class="icon-menu">
+                <div class="icon1"><i class="fa-solid fa-bell" onclick="toggleMenu1()"></i></div>
+
+                <div class="dropdown1" id="dropdownMenu1">
+                    <h3>Program Notification Messages</h3>
+                    <p>1. New program Available</p>
+                    <p>New program Alert!</p>
+                    <p>Advance fitnesswellness Techniques" is now live. Start learning the latest in worldwide and user flows today.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="search-bar" id="myInput">
+            <input type="text" id="inputvalue" placeholder="Search Programs"/>
+            <i class="fa-solid fa-magnifying-glass"></i>
+        </div>
+    </header>
+
+    <main>
+        <div class="filter-program">
+            <div class="filter-page">
+                <section class="filter-container">
+                    <div class="filter-image" id="filterToggle">
+                        <img src="fitness_image/filter.png">
+                        <span class="filterText">Filter Categories</span>
+                    </div>
+                    <img src="fitness_image/filterbackimage.png" class="filter-backimage">
+                </section>
+
+                <section class="program-container" id="programSection">
+                    <div class="types">
+                        <div class="typesofprogarm">
+                            <h2>Types of Program</h2>
+                            <label><input type="checkbox">Weight loss</label>
+                            <label><input type="checkbox">Muscle gain</label>
+                            <label><input type="checkbox">Flexibility Mindfulness</label>
+                            <label><input type="checkbox">Endurance</label>
+                            <label><input type="checkbox">General fitness</label>
+                            <label><input type="checkbox">Strength training</label>
+                        </div>
+
+                        <div class="typesofprogarm">
+                            <h2>Program Type</h2>
+                            <label><input type="radio">Daily workouts</label>
+                            <label><input type="radio">Personal Trainings</label>
+                            <label><input type="radio">Corporate Wellness</label>
+                            <label><input type="radio">Video Based session</label>
+                            <label><input type="radio">Home workouts</label>
+                        </div>
+
+                        <div class="typesofprogarm">
+                            <h2>Duration</h2>
+                            <label><input type="radio">7Days</label>
+                            <label><input type="radio">14Days</label>
+                            <label><input type="radio">30Days</label>
+                            <label><input type="radio">3Month</label>
+                            <label><input type="radio">Ongoing</label>
+                        </div>
+
+                        <div class="typesofprogarm">
+                            <h2>Subscription Type</h2>
+                            <label><input type="radio">Basic plan</label>
+                            <label><input type="radio">Premium plan</label>
+                            <label><input type="radio">Standard plan</label>
+                        </div>
+
+                        <div class="typesofprogarm">
+                            <h2>Ratings</h2>
+                            <label><input type="radio">5 star <span>★★★★★</span></label>
+                            <label><input type="radio">4 star & Above</label>
+                        </div>
+                    </div>
+
+                    <a href="submit.html"><button type="submit" class="submit-btn">Submit</button></a>
+                </section>
+            </div>
+
+            <div class="feature2">
+                <div class="wishlist1">
+                    <button class="btnwishlist"><i class="icon fa-regular fa-heart"></i></button>
+                </div>
+                <img src="fitness_image/box1.png" alt="Box1">
+                <p style="font-weight: 600;">HIIT Fitness</p>
+                <small>6 weeks</small>
+                <p class="daily1">Daily 1 hour session</p>
+                <p class="trainer-name3">Trainer : Thompson</p>
+                <p class="price2">Rupees: 2500/Month</p>
+                <a href="subscription.html"><button class="start">Subscribe</button></a>
+            </div>
+
+            <div class="feature2">
+                <div class="wishlist1">
+                    <button class="btnwishlist"><i class="icon fa-regular fa-heart"></i></button>
+                </div>
+                <img src="fitness_image/box2.png" alt="Box2">
+                <p style="font-weight: 600;">Personal Training</p>
+                <small>6 weeks</small>
+                <p class="daily1">Daily 1 hour session</p>
+                <p class="trainer-name3">Trainer : Martine</p>
+                <p class="price2">Rupees: 2500/Month</p>
+                <a href="subscription.html"><button class="start">Subscribe</button></a>
+            </div>  
+            
+            <div class="feature2">
+                <div class="wishlist1">
+                    <button class="btnwishlist"><i class="icon fa-regular fa-heart"></i></button>
+                </div>
+                <img src="fitness_image/box3.png" alt="Box3">
+                <p style="font-weight: 600;">Corporate wellness</p>
+                <small>6 weeks</small>
+                <p class="daily1">Daily 1 hour session</p>
+                <p class="trainer-name3">Trainer : Catherine</p>
+                <p class="price2">Rupees: 2500/Month</p>
+                <a href="subscription.html"><button class="start">Subscribe</button></a>
+            </div>  
+            
+            <div class="feature2">
+                <div class="wishlist1">
+                    <button class="btnwishlist"><i class="icon fa-regular fa-heart"></i></button>
+                </div>
+                <img src="fitness_image/box4.png" alt="Box4">
+                <p style="font-weight: 600;">Nutrition Program</p>
+                <small>6 weeks</small>
+                <p class="daily1">Daily 1 hour session</p>
+                <p class="trainer-name3">Trainer : David</p>
+                <p class="price2">Rupees: 2500/Month</p>
+                <a href="subscription.html"><button class="start">Subscribe</button></a>
+            </div>  
+            
+            <div class="feature2">
+                <div class="wishlist1">
+                    <button class="btnwishlist"><i class="icon fa-regular fa-heart"></i></button>
+                </div>
+                <img src="fitness_image/box5.png" alt="Box5">
+                <p style="font-weight: 600;">Cardio program</p>
+                <small>6 weeks</small>
+                <p class="daily1">Daily 1 hour session</p>
+                <p class="trainer-name3">Trainer : Catherine</p>
+                <p class="price2">Rupees: 2500/Month</p>
+                <a href="subscription.html"><button class="start">Subscribe</button></a>
+            </div>
+
+            <div class="feature2">
+                <div class="wishlist1">
+                    <button class="btnwishlist"><i class="icon fa-regular fa-heart"></i></button>
+                </div>
+                <img src="fitness_image/box6.png" alt="Box6">
+                <p style="font-weight: 600;">Healthcare program</p>
+                <small>6 weeks</small>
+                <p class="daily1">Daily 1 hour session</p>
+                <p class="trainer-name3">Trainer : Andrew</p>
+                <p class="price2">Rupees: 2500/Month</p>
+                <a href="subscription.html"><button class="start">Subscribe</button></a>
+            </div>
+
+            <div class="feature2">
+                <div class="wishlist1">
+                    <button class="btnwishlist"><i class="icon fa-regular fa-heart"></i></button>
+                </div>
+                <img src="fitness_image/box7.png" alt="Box7">
+                <p style="font-weight: 600;">Weight loss program</p>
+                <small>6 weeks</small>
+                <p class="daily1">Daily 1 hour session</p>
+                <p class="trainer-name3">Trainer : Thompson</p>
+                <p class="price2">Rupees: 2500/Month</p>
+                <a href="subscription.html"><button class="start">Subscribe</button></a>
+            </div>
+
+            <div class="feature2">
+                <div class="wishlist1">
+                    <button class="btnwishlist"><i class="icon fa-regular fa-heart"></i></button>
+                </div>
+                <img src="fitness_image/box8.png" alt="Box8">
+                <p style="font-weight: 600;">Strength Training</p>
+                <small>6 weeks</small>
+                <p class="daily1">Daily 1 hour session</p>
+                <p class="trainer-name3">Trainer : Stew</p>
+                <p class="price2">Rupees: 2500/Month</p>
+                <a href="subscription.html"><button class="start">Subscribe</button></a>
+            </div>
+
+            <div class="feature2">
+                <div class="wishlist1">
+                    <button class="btnwishlist"><i class="icon fa-regular fa-heart"></i></button>
+                </div>
+                <img src="fitness_image/box9.png" alt="Box9">
+                <p style="font-weight: 600;">Yoga and meditation</p>
+                <small>6 weeks</small>
+                <p class="daily1">Daily 1 hour session</p>
+                <p class="trainer-name3">Trainer : Thompson</p>
+                <p class="price2">Rupees: 2500/Month</p>
+                <a href="subscription.html"><button class="start">Subscribe</button></a>
+            </div>
+        </div>
+    </main>
+
+     
+    <footer class="footer">
+        <div class="footer-container">
+            <img src="fitness_image/logo.png" alt="logo of fitness website" class="footer-logo">
+
+            <div class="footer-section">
+                <h2>About Us</h2>
+                <ul>
+                    <li>Who We Are</li>
+                    <li>Our Mission</li>
+                    <li>How It Works</li>
+                    <li>Success</li>
+                    <li>Courses</li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h2>Quick Links</h2>
+                <ul>
+                    <li>Browse</li>
+                    <li>Packages</li>
+                    <li>Categories</li>
+                    <li>Support</li>
+                    <li>Blog</li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h2>Features</h2>
+                <ul>
+                    <li>HIIT</li>
+                    <li>Strength Yoga</li>
+                    <li>Cardio</li>
+                    <li>Cycling</li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h2>Contact & Social</h2>
+                <ul>
+                    <li>123 saik street, chennai, TN</li>
+                    <li>+91-7867980-688</li>
+                    <li>Fitness@Fitnesscenter.com</li>
+                </ul>
+            </div>
+
+            <img src="fitness_image/footer.png" alt="Dumbbells" class="footer-logo">
+        </div>
+
+        <div class="footer-container2">
+            <div class="footer-section1">
+                <p class="copyrights">&copy; 2025 Fitness center. All rights reserved.</p>
+                <p class="terms">Terms & Conditions | Privacy Policy</p>
+            </div>
+
+            <div class="social-icons">
+                <h2>Follow Us On:</h2>
+                <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                <a href="#"><i class="fa-brands fa-google"></i></a>
+                <a href="#"><i class="fab fa-facebook facebook-icon"></i></a>
+                <a href="#"><i class="fa-brands fa-square-twitter"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="fitnessweb.js"></script>
+    <script>
+        const filterToggle = document.getElementById('filterToggle');
+        const programSection = document.getElementById('programSection');
+
+        filterToggle.addEventListener('click', () => {
+            programSection.classList.toggle('show');
+        });
+    </script>
+</body>
+</html>

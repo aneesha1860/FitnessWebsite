@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Subscription - Fitness Website</title>
+    <link rel="stylesheet" href="fitness.css">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <img src="fitness_image/logo.png" alt="Logo of fitness image" class="logo">
+
+        <nav class="navbar">
+            <ul>
+                <li><a href="home1.html">Home</a></li>
+                <li><a href="program.html">Programs</a></li>
+                <li><a href="tracking.html">Tracking</a></li>
+                <li><a href="" class="active">Subscriptions</a></li>
+                <li><a href="blogs.html">Blogs</a></li>
+                <li><a href="contact.html">Contact us</a></li>
+            </ul>
+        </nav>
+
+        <div class="user-details">
+            <div class="profile-menu">
+                <img src="fitness_image/user.png" alt="user" class="user-profile" onclick="toggleMenu()">
+
+                <div class="dropdown" id="dropdownMenu">
+                    <h3>My Accounts</h3>
+                    <a href="personal-information.html">Personal Information</a>
+                    <a href="startprogram.html">My Program</a>
+                    <a href="password.html">Password Manager</a>
+                    <a href="logout.html">Logout</a>
+                </div>
+            </div>
+            <a href="wishlist.html" class="icon1"><i class="fa-regular fa-heart"></i></a>
+            <div class="icon-menu">
+                <div class="icon1"><i class="fa-solid fa-bell" onclick="toggleMenu1()"></i></div>
+
+                <div class="dropdown1" id="dropdownMenu1">
+                    <h3>Program Notification Messages</h3>
+                    <p>1. New program Available</p>
+                    <p>New program Alert!</p>
+                    <p>Advance fitnesswellness Techniques" is now live. Start learning the latest in worldwide and user flows today.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="search-bar" id="myInput">
+            <input type="text" id="inputvalue" placeholder="Search Programs"/>
+            <i class="fa-solid fa-magnifying-glass"></i>
+        </div>
+    </header>
+
+    <main>
+        <section class="subscription">
+            <h2 class="title">Subscription</h2>
+            <div class="card-container">
+                <div class="card-box">
+                    <h2>Basic Plan</h2>
+                    <p class="price1" style="color: dimgray;">$7/mo</p>
+                    <p class="trail" style="background-color: black;">No Free Trail</p>
+                    <ul>
+                        <li><span class="tick">✔</span>Limited Access only</li>
+                        <li><span class="cross">✖</span>Group challenges</li>
+                        <li><span class="cross">✖</span>All Resources</li> 
+                        <li><span class="cross">✖</span>Nutrition tracking</li>
+                        <li><span class="cross">✖</span>Trainer support</li>
+                    </ul>
+                    <button class="subscribe-btn">Subscribe Now</button>
+                    <button class="view-btn">View detail</button>
+                </div>
+
+            <div class="card-box">
+                    <h2>Premium Plan</h2>
+                    <p class="price1" style="color: rgb(42, 150, 238);">$39/mo</p>
+                    <p class="trail" style="background-color:rgb(42, 150, 238) ;">14 days Free Trail</p>
+                    <ul>
+                        <li><span class="tick">✔</span>Access to advanced workouts</li>
+                        <li><span class="tick">✔</span>Group challenges</li>
+                        <li><span class="cross">✔</span>All Resources</li> 
+                        <li><span class="tick">✔</span>Nutrition tracking</li>
+                        <li><span class="tick">✔</span>Trainer support</li>
+                    </ul>
+                    <button class="subscribe-btn">Subscribe Now</button>
+                    <button class="view-btn">View detail</button>
+                </div>
+
+                <div class="card-box">
+                    <h2>Standard Plan</h2>
+                    <p class="price1" style="color: red">$19/mo</p>
+                    <p class="trail" style="background-color: #ff3b30;">7 Days Free Trail</p>
+                    <ul>
+                        <li><span class="tick">✔</span>Acess to advanced workouts</li>
+                        <li><span class="tick">✔</span>Group challenges</li>
+                        <li><span class="cross">✖</span>All Resources</li> 
+                        <li><span class="cross">✖</span>Nutrition tracking</li>
+                        <li><span class="cross">✖</span>Trainer support</li>
+                    </ul>
+                    <button class="subscribe-btn">Subscribe Now</button>
+                    <button class="view-btn">View detail</button>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="card-container1">
+                <div class="card-box1">
+                    <h2>Basic Plan details</h2>
+                    <ul>
+                        <li><span class="tick">✔</span>Limited (Beginner only)</li>
+                        <li><span class="tick">✔</span>10 Videos</li>
+                        <li><span class="tick">✔</span>Mobile Only</li>
+                        <li><span class="tick">✔</span>₹199/month</li>
+                    </ul>
+                </div>
+
+                <div class="card-box1">
+                    <h2>Premium Plan details</h2>
+                    <ul>
+                        <li><span class="tick">✔</span>Baisc to Intermediate</li>
+                        <li><span class="tick">✔</span>20+ Videos</li>
+                        <li><span class="tick">✔</span>Mobile Only</li>
+                        <li><span class="tick">✔</span>₹499/month</li>
+                    </ul>
+                </div>
+
+                <div class="card-box1">
+                    <h2>Standard Plan details</h2>
+                    <ul>
+                        <li><span class="tick">✔</span>Full Access (All levels)</li>
+                        <li><span class="tick">✔</span>200+ HD Tutorials</li>
+                        <li><span class="tick">✔</span>Mobile + Web</li>
+                        <li><span class="tick">✔</span>₹999/month</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <img src="fitness_image/logo.png" alt="logo of fitness website" class="footer-logo">
+
+            <div class="footer-section">
+                <h2>About Us</h2>
+                <ul>
+                    <li>Who We Are</li>
+                    <li>Our Mission</li>
+                    <li>How It Works</li>
+                    <li>Success</li>
+                    <li>Courses</li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h2>Quick Links</h2>
+                <ul>
+                    <li>Browse</li>
+                    <li>Packages</li>
+                    <li>Categories</li>
+                    <li>Support</li>
+                    <li>Blog</li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h2>Features</h2>
+                <ul>
+                    <li>HIIT</li>
+                    <li>Strength Yoga</li>
+                    <li>Cardio</li>
+                    <li>Cycling</li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h2>Contact & Social</h2>
+                <ul>
+                    <li>123 saik street, chennai, TN</li>
+                    <li>+91-7867980-688</li>
+                    <li>Fitness@Fitnesscenter.com</li>
+                </ul>
+            </div>
+
+            <img src="fitness_image/footer.png" alt="Dumbbells" class="footer-logo">
+        </div>
+
+        <div class="footer-container2">
+            <div class="footer-section1">
+                <p class="copyrights">&copy; 2025 Fitness center. All rights reserved.</p>
+                <p class="terms">Terms & Conditions | Privacy Policy</p>
+            </div>
+
+            <div class="social-icons">
+                <h2>Follow Us On:</h2>
+                <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                <a href="#"><i class="fa-brands fa-google"></i></a>
+                <a href="#"><i class="fab fa-facebook facebook-icon"></i></a>
+                <a href="#"><i class="fa-brands fa-square-twitter"></i></a>
+            </div>
+        </div>
+    </footer>
+
+
+    <script src="fitnessweb.js"></script>
+</body>
+</html>

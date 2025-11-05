@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Start Program - Fitness Website</title>
+    <link rel="stylesheet" href="fitness.css">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <img src="fitness_image/logo.png" alt="Logo of fitness image" class="logo">
+
+        <nav class="navbar">
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="program.html">Programs</a></li>
+                <li><a href="tracking.html">Tracking</a></li>
+                <li><a href="subscription.html" class="active">Subscriptions</a></li>
+                <li><a href="blogs.html">Blogs</a></li>
+                <li><a href="contact.html">Contact us</a></li>
+            </ul>
+        </nav>
+
+        <div class="user-details">
+            <div class="profile-menu">
+                <img src="fitness_image/user.png" alt="user" class="user-profile" onclick="toggleMenu()">
+
+                <div class="dropdown" id="dropdownMenu">
+                    <h3>My Accounts</h3>
+                    <a href="personal-information.html">Personal Information</a>
+                    <a href="startprogram.html">My Program</a>
+                    <a href="password.html">Password Manager</a>
+                    <a href="logout.html">Logout</a>
+                </div>
+            </div>
+            <a href="wishlist.html" class="icon1"><i class="fa-regular fa-heart"></i></a>
+            <div class="icon-menu">
+                <div class="icon1"><i class="fa-solid fa-bell" onclick="toggleMenu1()"></i></div>
+
+                <div class="dropdown1" id="dropdownMenu1">
+                    <h3>Program Notification Messages</h3>
+                    <p>1. New program Available</p>
+                    <p>New program Alert!</p>
+                    <p>Advance fitnesswellness Techniques" is now live. Start learning the latest in worldwide and user flows today.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="search-bar" id="myInput">
+            <input type="text" id="inputvalue" placeholder="Search Programs"/>
+            <i class="fa-solid fa-magnifying-glass"></i>
+        </div>
+    </header>
+
+    <main>
+        <section class="subscription1">
+            <h2 class="title1">My Program and subscription</h2>
+            <div class="card-container2" style="max-width: 1000px; margin: 0 auto;">
+                <div class="card-box2">
+                    <div class="card1">
+                        <h2>Premium Plan</h2>
+                        <p class="price1" style="color: rgb(42, 150, 238);">$39/mo</p>
+                        <img src="fitness_image/weeklyprogressgraph.png" alt="weekly progress">
+                    </div>
+
+                    <div class="card1">
+                        <p class="trail" style="background-color:rgb(42, 150, 238) ;">14 days Free Trail</p>
+                        <ul>
+                            <li><span class="tick">✔</span>Access to advanced workouts</li>
+                            <li><span class="tick">✔</span>Group challenges</li>
+                            <li><span class="tick">✔</span>All Resources</li> 
+                            <li><span class="tick">✔</span>Nutrition tracking</li>
+                            <li><span class="tick">✔</span>Trainer support</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="card-box3">
+                    <a href="submit.html">Start Program</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="start-container">
+            <div class="card-box4">
+                <img src="fitness_image/wishlist.png" alt="Weight loss program">
+                <h2>Weight loss program</h2>
+                <p class="days">30 days Duration Period</p>
+                <p class="price">Rs.2,500/Month</p>
+                <div class="trainer-name2">
+                    <p>Trainer: Sofiya Thompson</p>
+                    <div class="star"> ★  ★  ★  ★  ★</div>
+                </div>
+            </div>
+
+            <div class="card-box5">
+                <h2>The Weight loss Program - 2025</h2>
+                <p>Shed fat, boost energy, and buikd lifelong healthy habits with our expertly designed Weight Loss Program. This plan is ideal for individuals aiming to burn calories efficiently, tone their body, and stay motivated throughout their journey.</p>
+                <h2>Whats:Included</h2>
+                <ul>
+                    <li><span class="tick">✔</span>Daily Guided Workouts</li>
+                    <li><span class="tick">✔</span>Nutrition & Meal Plans</li>
+                    <li><span class="tick">✔</span>Weekly Progress Tracking</li>
+                    <li><span class="tick">✔</span>Motivational Challenges</li>
+                    <li><span class="tick">✔</span>Expert Tips & Coaching</li>
+                </ul>
+            </div>
+
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <img src="fitness_image/logo.png" alt="logo of fitness website" class="footer-logo">
+
+            <div class="footer-section">
+                <h2>About Us</h2>
+                <ul>
+                    <li>Who We Are</li>
+                    <li>Our Mission</li>
+                    <li>How It Works</li>
+                    <li>Success</li>
+                    <li>Courses</li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h2>Quick Links</h2>
+                <ul>
+                    <li>Browse</li>
+                    <li>Packages</li>
+                    <li>Categories</li>
+                    <li>Support</li>
+                    <li>Blog</li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h2>Features</h2>
+                <ul>
+                    <li>HIIT</li>
+                    <li>Strength Yoga</li>
+                    <li>Cardio</li>
+                    <li>Cycling</li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h2>Contact & Social</h2>
+                <ul>
+                    <li>123 saik street, chennai, TN</li>
+                    <li>+91-7867980-688</li>
+                    <li>Fitness@Fitnesscenter.com</li>
+                </ul>
+            </div>
+
+            <img src="fitness_image/footer.png" alt="Dumbbells" class="footer-logo">
+        </div>
+
+        <div class="footer-container2">
+            <div class="footer-section1">
+                <p class="copyrights">&copy; 2025 Fitness center. All rights reserved.</p>
+                <p class="terms">Terms & Conditions | Privacy Policy</p>
+            </div>
+
+            <div class="social-icons">
+                <h2>Follow Us On:</h2>
+                <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                <a href="#"><i class="fa-brands fa-google"></i></a>
+                <a href="#"><i class="fab fa-facebook facebook-icon"></i></a>
+                <a href="#"><i class="fa-brands fa-square-twitter"></i></a>
+            </div>
+        </div>
+    </footer>
+
+
+    <script src="fitnessweb.js"></script>
+</body>
+</html>

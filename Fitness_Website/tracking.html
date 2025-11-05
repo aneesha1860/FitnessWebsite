@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tracking - Fitness Website</title>
+    <link rel="stylesheet" href="fitness.css">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <img src="fitness_image/logo.png" alt="Logo of fitness image" class="logo">
+
+        <nav class="navbar">
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="program.html">Programs</a></li>
+                <li><a href="" class="active">Tracking</a></li>
+                <li><a href="subscription.html">Subscriptions</a></li>
+                <li><a href="blogs.html">Blogs</a></li>
+                <li><a href="contact.html">Contact us</a></li>
+            </ul>
+        </nav>
+
+        <div class="user-details">
+            <div class="profile-menu">
+                <img src="fitness_image/user.png" alt="user" class="user-profile" onclick="toggleMenu()">
+
+                <div class="dropdown" id="dropdownMenu">
+                    <h3>My Accounts</h3>
+                    <a href="personal-information.html">Personal Information</a>
+                    <a href="startprogram.html">My Program</a>
+                    <a href="password.html">Password Manager</a>
+                    <a href="logout.html">Logout</a>
+                </div>
+            </div>
+            <a href="wishlist.html" class="icon1"><i class="fa-regular fa-heart"></i></a>
+            <div class="icon-menu">
+                <div class="icon1"><i class="fa-solid fa-bell" onclick="toggleMenu1()"></i></div>
+
+                <div class="dropdown1" id="dropdownMenu1">
+                    <h3>Program Notification Messages</h3>
+                    <p>1. New program Available</p>
+                    <p>New program Alert!</p>
+                    <p>Advance fitnesswellness Techniques" is now live. Start learning the latest in worldwide and user flows today.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="search-bar" id="myInput">
+            <input type="text" id="inputvalue" placeholder="Search Programs"/>
+            <i class="fa-solid fa-magnifying-glass"></i>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <h2 id="page-title">Weekly Progress Tracking</h2>
+
+            <div id="feature-image-container">
+                <img id="feature-image" src="fitness_image/weeklyprogress.png" alt="Feature Image" />
+            </div>
+
+            <div class="options" id="options">
+                <label class="option">
+                    <input type="radio" name="feature" value="daily" />
+                        Daily Guided Workouts
+                </label>
+
+                <label class="option selected">
+                    <input type="radio" name="feature" value="weekly" checked />
+                        Weekly Progress Tracking
+                </label>
+
+                <label class="option">
+                    <input type="radio" name="feature" value="nutrition" />
+                        Nutrition & Meal Plans
+                </label>
+
+                <label class="option">
+                    <input type="radio" name="feature" value="motivation" />
+                        Motivational Challenges
+                </label>
+
+                <label class="option">
+                    <input type="radio" name="feature" value="coaching" />
+                        Expert Tips & Coaching
+                </label>
+            </div>
+        </div>
+
+        <div class="description"  id="weekly">
+            <div class="weekly-description">
+                <div class="weekly-content">
+                    <h2>Weekly Progress Tracking</h2>
+                    <div class="weekly1">
+                        <h3>Initial Assessment & Goal Setting</h3>
+                        <ul>
+                            <li><span class="tick">✔</span>Baseline fitness test(Strength, endurance, flexibility)</li>
+                            <li><span class="tick">✔</span>Body measurements(weight, BMI, waist/hip ratio)</li>
+                            <li><span class="tick">✔</span>Personalized goal setup (e.g., lose 5kg in 4 weeks)</li>
+                        </ul>
+                    </div>
+
+                    <div class="weekly1">
+                        <h3>Perforamance Milestones</h3>
+                        <ul>
+                            <li><span class="tick">✔</span>7-day streaks</li>
+                            <li><span class="tick">✔</span>New personal records(e.g., 30-min HIIT without stopping)</li>
+                            <li><span class="tick">✔</span>Nutrition adherence for 5 consecutive days</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <img src="fitness_image/weeklyprogressgraph.png" alt="weekly-progress">
+            </div>
+        </div>
+
+        <div class="description" id="daily">
+            <div class="daily-description">
+                <div class="daily-content">
+                    <h2>Day 1 - Full Body Burn</h2>
+                    <ul>
+                        <li><span class="tick">✔</span>Warm-up (5 mins cardio)</li>
+                        <li><span class="tick">✔</span>HIIT Full Body Circuit (20 mins)</li>
+                        <li><span class="tick">✔</span>Core Strength (10 mins)</li>
+                        <li><span class="tick">✔</span>Cool Down Stretch (5 mins)</li>
+                    </ul>
+                </div>
+
+                <div class="daily-content">
+                    <h2>Day 2 - Lower Body Focus</h2>
+                    <ul>
+                        <li><span class="tick">✔</span>Glute Activation</li>
+                        <li><span class="tick">✔</span>Leg Day Workout (Squats, Lunges, Deadlifts - 25 mins)</li>
+                        <li><span class="tick">✔</span>Resistance Band Burnout (10 mins)</li>
+                        <li><span class="tick">✔</span>Recovery Stretch (5 mins)</li>
+                    </ul>
+                </div>
+
+                <div class="daily-content">
+                    <h2>Day 3- Active Recovery + Mobility</h2>
+                    <ul>
+                        <li><span class="tick">✔</span>Dynamic Stretching (10 mins)</li>
+                        <li><span class="tick">✔</span>Foam Rolling Routine (10 mins)</li>
+                        <li><span class="tick">✔</span>Guided Breathing / Light Yoga (10 mins)</li>
+                    </ul>
+                </div>
+
+                <div class="daily-content">
+                    <h2>Day 4 - Upper Body Strength</h2>
+                    <ul>
+                        <li><span class="tick">✔</span>Push-Up Variations (5 mins)</li>
+                        <li><span class="tick">✔</span>Dumbbell Circuit (Shoulders, Back, Arms - 25 mins)</li>
+                        <li><span class="tick">✔</span>Core Blaster (10 mins)</li>
+                    </ul>
+                </div>
+            </div>   
+        </div>
+
+        <div class="description" id="nutrition">
+            <h1>Weekly Meal Plan Overview</h1>
+            <div class="meal-plan">
+                <div class="meal-section meal-day">
+                    <h2>Day</h2>
+                    <p>Monday</p>
+                    <p>Tuesday</p>
+                    <p>Wednesday</p>
+                    <p>Thursday</p>
+                    <p>Friday</p>
+                    <p>Saturday</p>
+                    <p>Sunday</p>
+                </div>
+
+                <div class="meal-section">
+                    <h2>Breakfast</h2>
+                    <ul>
+                        <li><span class="tick">✔</span>Oatmeal + Berries</li>
+                        <li><span class="tick">✔</span>Avacado Toast + Egg</li>
+                        <li><span class="tick">✔</span>Smoothie Bowl</li>
+                        <li><span class="tick">✔</span>Scrambled Eggs + Toast</li>
+                        <li><span class="tick">✔</span>Protein Pancakes</li>
+                        <li><span class="tick">✔</span>Yogurt Parfait</li>
+                        <li><span class="tick">✔</span>Banana Protein Shake</li>
+                    </ul>
+                </div>
+
+                <div class="meal-section">
+                    <h2>Dinner</h2>
+                    <ul>
+                        <li><span class="tick">✔</span>Quinoa + Veggie Stir-fry</li>
+                        <li><span class="tick">✔</span>Brown Rice + Salmon</li>
+                        <li><span class="tick">✔</span>Grilled Turkey Breast</li>
+                        <li><span class="tick">✔</span>Zucchini Noodles + Tofu</li>
+                        <li><span class="tick">✔</span>Pasta + Lean Meat Sauce</li>
+                        <li><span class="tick">✔</span>Veggie Tacos</li>
+                        <li><span class="tick">✔</span>Stir-fried Chicken + Rice</li>
+                    </ul>
+                </div>
+
+                <div class="meal-section">
+                    <h2>Lunch</h2>
+                    <ul>
+                        <li><span class="tick">✔</span>Grilled Chicken Bowl</li>
+                        <li><span class="tick">✔</span>Tuna Salad Wrap</li>
+                        <li><span class="tick">✔</span>Chickpea Salad</li>
+                        <li><span class="tick">✔</span>Lentil Soup + Bread</li>
+                        <li><span class="tick">✔</span>Chicken Caesar Salad</li>
+                        <li><span class="tick">✔</span>Quinoa Tabbouleh Bowl</li>
+                        <li><span class="tick">✔</span>Baked Sweet Potato</li>
+                    </ul>
+                </div>
+
+                <div class="meal-section">
+                    <h2>Snack Ideas</h2>
+                    <ul>
+                        <li><span class="tick">✔</span>Greek Yogurt + Nuts</li>
+                        <li><span class="tick">✔</span>Apple Slices + Peanut Butter</li>
+                        <li><span class="tick">✔</span>Protein Bar</li>
+                        <li><span class="tick">✔</span>Carrot Sticks + Hummus</li>
+                        <li><span class="tick">✔</span>Handful of Almonds</li>
+                        <li><span class="tick">✔</span>Rice Cakes + Avacado</li>
+                        <li><span class="tick">✔</span>Cottage Cheese + Fruit</li>                        
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="description" id="motivation">
+            <div class="motivation-section">
+                <div class="motivation-plan">
+                    <h2>7-Day Fitness Kickstart</h2>
+                    <ul>
+                        <li><span class="tick">✔</span>Daily Short Workouts (10-15 minutes)</li>                        
+                        <li><span class="tick">✔</span>Motivation Quotes each day</li>                        
+                        <li><span class="tick">✔</span>Track streaks to unlock rewards</li>                        
+                    </ul>
+                </div>
+
+                <div class="motivation-plan">
+                    <h2>Mindset Mondays</h2>
+                    <ul>
+                        <li><span class="tick">✔</span>Weekly challenges focused on mental fitness</li>                        
+                        <li><span class="tick">✔</span>Journaling prompts, gratitude tasks</li>                        
+                        <li><span class="tick">✔</span>Share your reflections with the community</li>                        
+                    </ul>
+                </div>
+
+                 <div class="motivation-plan">
+                    <h2>21-day Transformation Journey</h2>
+                    <ul>
+                        <li><span class="tick">✔</span>Combines workouts, meals and mindset practices</li>                        
+                        <li><span class="tick">✔</span>Weekly progress check-ins</li>                        
+                        <li><span class="tick">✔</span>Earn badges for milestones (e.g., 7 days in a row, 100 squats completed)</li>                        
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <img src="fitness_image/logo.png" alt="logo of fitness website" class="footer-logo">
+
+            <div class="footer-section">
+                <h2>About Us</h2>
+                <ul>
+                    <li>Who We Are</li>
+                    <li>Our Mission</li>
+                    <li>How It Works</li>
+                    <li>Success</li>
+                    <li>Courses</li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h2>Quick Links</h2>
+                <ul>
+                    <li>Browse</li>
+                    <li>Packages</li>
+                    <li>Categories</li>
+                    <li>Support</li>
+                    <li>Blog</li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h2>Features</h2>
+                <ul>
+                    <li>HIIT</li>
+                    <li>Strength Yoga</li>
+                    <li>Cardio</li>
+                    <li>Cycling</li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h2>Contact & Social</h2>
+                <ul>
+                    <li>123 saik street, chennai, TN</li>
+                    <li>+91-7867980-688</li>
+                    <li>Fitness@Fitnesscenter.com</li>
+                </ul>
+            </div>
+
+            <img src="fitness_image/footer.png" alt="Dumbbells" class="footer-logo">
+        </div>
+
+        <div class="footer-container2">
+            <div class="footer-section1">
+                <p class="copyrights">&copy; 2025 Fitness center. All rights reserved.</p>
+                <p class="terms">Terms & Conditions | Privacy Policy</p>
+            </div>
+
+            <div class="social-icons">
+                <h2>Follow Us On:</h2>
+                <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                <a href="#"><i class="fa-brands fa-google"></i></a>
+                <a href="#"><i class="fab fa-facebook facebook-icon"></i></a>
+                <a href="#"><i class="fa-brands fa-square-twitter"></i></a>
+            </div>
+        </div>
+    </footer>
+
+
+    <script src="fitnessweb.js"></script>
+    <script>
+        const featureImages = {
+            daily: "fitness_image/dailyworks.png",
+            weekly: "fitness_image/weeklyprogress.png",
+            nutrition: "fitness_image/nutrition.png",
+            motivation: "fitness_image/motivation.png"
+        };
+
+        function showFeature(value) {
+            document.querySelectorAll('.description').forEach(div => div.style.display = 'none');
+            document.querySelectorAll('.option').forEach(label => label.classList.remove('selected'));
+
+            const selectedRadio = document.querySelector(`input[value="${value}"]`);
+            const selectedLabel = selectedRadio.closest('label');
+            selectedLabel.classList.add('selected');
+
+            const optionsContainer = document.getElementById('options');
+            const labels = Array.from(optionsContainer.children);
+            labels.forEach(label => optionsContainer.appendChild(label)); 
+            optionsContainer.insertBefore(selectedLabel, optionsContainer.children[Math.floor(labels.length/2)]);
+
+            document.getElementById(value).style.display = 'block';
+
+            document.getElementById('feature-image').src = featureImages[value];
+        }
+
+        document.addEventListener("DOMContentLoaded", () => {
+            const checkedRadio = document.querySelector('input[name="feature"]:checked');
+            if (checkedRadio) showFeature(checkedRadio.value);
+        });
+
+        document.querySelectorAll('input[name="feature"]').forEach(radio => {
+            radio.addEventListener('change', function() {
+                showFeature(this.value);
+            });
+        });
+    </script>
+</body>
+</html>

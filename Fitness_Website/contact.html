@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Fitness Website</title>
+    <link rel="stylesheet" href="fitness.css">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <img src="fitness_image/logo.png" alt="Logo of fitness image" class="logo">
+
+        <nav class="navbar">
+            <ul>
+                <li><a href="home1.html">Home</a></li>
+                <li><a href="program.html">Programs</a></li>
+                <li><a href="tracking.html">Tracking</a></li>
+                <li><a href="subscription.html">Subscriptions</a></li>
+                <li><a href="blogs.html">Blogs</a></li>
+                <li><a href="" class="active">Contact us</a></li>
+            </ul>
+        </nav>
+
+        <div class="user-details">
+            <div class="profile-menu">
+                <img src="fitness_image/user.png" alt="user" class="user-profile" onclick="toggleMenu()">
+
+                <div class="dropdown" id="dropdownMenu">
+                    <h3>My Accounts</h3>
+                    <a href="personal-information.html">Personal Information</a>
+                    <a href="startprogram.html">My Program</a>
+                    <a href="password.html">Password Manager</a>
+                    <a href="logout.html">Logout</a>
+                </div>
+            </div>
+            <a href="wishlist.html" class="icon1"><i class="fa-regular fa-heart"></i></a>
+            <div class="icon-menu">
+                <div class="icon1"><i class="fa-solid fa-bell" onclick="toggleMenu1()"></i></div>
+
+                <div class="dropdown1" id="dropdownMenu1">
+                    <h3>Program Notification Messages</h3>
+                    <p>1. New program Available</p>
+                    <p>New program Alert!</p>
+                    <p>Advance fitnesswellness Techniques" is now live. Start learning the latest in worldwide and user flows today.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="search-bar" id="myInput">
+            <input type="text" id="inputvalue" placeholder="Search Programs"/>
+            <i class="fa-solid fa-magnifying-glass"></i>
+        </div>
+    </header>
+
+    <main>
+        <img src="fitness_image/contact.png" alt="customer care" class="contact-image">
+
+        <section class="contact-container">
+            <div class="contact-section">
+                <img src="fitness_image/address.png" alt="address" class="address-image">
+                <div class="address">
+                    <h3>Address:</h3>
+                    <p>123 Creative learn street, Roman City, TX 54321</p>
+                </div>
+            </div>
+
+            <div class="contact-section1">
+                <img src="fitness_image/followus.png" alt="follow us" class="follow-image">
+                <div class="follow">
+                    <h3>Follow Us</h3>
+                    <p>[Instagram, Facebook]</p>
+                    <div class="social-icons1">
+                        <a href="#"><i class="fa-brands fa-google"></i></a>
+                        <a href="#"><i class="fab fa-facebook facebook-icon"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-square-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact-container1">
+            <img src="fitness_image/contact2.png" alt="contact-image" class="contact-image2">
+            <div class="contact-section2">
+                <div class="phone">
+                    <img src="fitness_image/phone.png">
+                    <p class="help-contact">Need help? Our trainers are here: +91-98765 43210</p>
+                </div>
+
+                <p>Fitness guidance, 24/7 - Call +91-98765 43210</p>
+                <p>Questions about memeberships? Reach us at +91-9876543210</p>
+            </div>
+        </section>
+
+        <section class="contact-container2">
+            <h2>We're here to help your Fitness glow!</h2>
+            <p>Have questions about our training, activites, or nutrition advice? Our team is happy to assist you.</p>
+            <p>Our team is always ready to assist you. Whether you're looking for course recommendations, facing technical issues, or simply want to share your thoughts - we'd love to hear from you.</p>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <img src="fitness_image/logo.png" alt="logo of fitness website" class="footer-logo">
+
+            <div class="footer-section">
+                <h2>About Us</h2>
+                <ul>
+                    <li>Who We Are</li>
+                    <li>Our Mission</li>
+                    <li>How It Works</li>
+                    <li>Success</li>
+                    <li>Courses</li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h2>Quick Links</h2>
+                <ul>
+                    <li>Browse</li>
+                    <li>Packages</li>
+                    <li>Categories</li>
+                    <li>Support</li>
+                    <li>Blog</li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h2>Features</h2>
+                <ul>
+                    <li>HIIT</li>
+                    <li>Strength Yoga</li>
+                    <li>Cardio</li>
+                    <li>Cycling</li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h2>Contact & Social</h2>
+                <ul>
+                    <li>123 saik street, chennai, TN</li>
+                    <li>+91-7867980-688</li>
+                    <li>Fitness@Fitnesscenter.com</li>
+                </ul>
+            </div>
+
+            <img src="fitness_image/footer.png" alt="Dumbbells" class="footer-logo">
+        </div>
+
+        <div class="footer-container2">
+            <div class="footer-section1">
+                <p class="copyrights">&copy; 2025 Fitness center. All rights reserved.</p>
+                <p class="terms">Terms & Conditions | Privacy Policy</p>
+            </div>
+
+            <div class="social-icons">
+                <h2>Follow Us On:</h2>
+                <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                <a href="#"><i class="fa-brands fa-google"></i></a>
+                <a href="#"><i class="fab fa-facebook facebook-icon"></i></a>
+                <a href="#"><i class="fa-brands fa-square-twitter"></i></a>
+            </div>
+        </div>
+    </footer>
+
+
+    <script src="fitnessweb.js"></script>
+</body>
+</html>

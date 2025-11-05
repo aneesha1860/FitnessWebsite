@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Subscriptions Added - Fitness Website</title>
+    <link rel="stylesheet" href="fitness.css">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <img src="fitness_image/logo.png" alt="Logo of fitness image" class="logo">
+
+        <nav class="navbar">
+            <ul>
+                <li><a href="home1.html">Home</a></li>
+                <li><a href="program.html">Programs</a></li>
+                <li><a href="tracking.html">Tracking</a></li>
+                <li><a href="subscription.html" class="active">Subscriptions</a></li>
+                <li><a href="blogs.html">Blogs</a></li>
+                <li><a href="contact.html">Contact us</a></li>
+            </ul>
+        </nav>
+
+        <div class="user-details">
+            <div class="profile-menu">
+                <img src="fitness_image/user.png" alt="user" class="user-profile" onclick="toggleMenu()">
+
+                <div class="dropdown" id="dropdownMenu">
+                    <h3>My Accounts</h3>
+                    <a href="personal-information.html">Personal Information</a>
+                    <a href="startprogram.html">My Program</a>
+                    <a href="password.html">Password Manager</a>
+                    <a href="logout.html">Logout</a>
+                </div>
+            </div>
+            <a href="wishlist.html" class="icon1"><i class="fa-regular fa-heart"></i></a>
+            <div class="icon-menu">
+                <div class="icon1"><i class="fa-solid fa-bell" onclick="toggleMenu1()"></i></div>
+
+                <div class="dropdown1" id="dropdownMenu1">
+                    <h3>Program Notification Messages</h3>
+                    <p>1. New program Available</p>
+                    <p>New program Alert!</p>
+                    <p>Advance fitnesswellness Techniques" is now live. Start learning the latest in worldwide and user flows today.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="search-bar" id="myInput">
+            <input type="text" id="inputvalue" placeholder="Search Programs"/>
+            <i class="fa-solid fa-magnifying-glass"></i>
+        </div>
+    </header>
+
+    <main>
+        <section class="subscription1">
+            <h2 class="title1">Premium Program</h2>
+            <div class="card-container2">
+                <div class="card-box2">
+                    <div class="card1">
+                        <h2>Premium Plan</h2>
+                        <p class="price1" style="color: rgb(42, 150, 238);">$39/mo</p>
+                        <button class="subscribe-btn">Subscribe Now</button>
+                        <p class="trainer-name1">Trainer : Sofiya Thomas</p>
+                    </div>
+
+                    <div class="card1">
+                        <p class="trail" style="background-color:rgb(42, 150, 238) ;">14 days Free Trail</p>
+                        <ul>
+                            <li><span class="tick">✔</span>Access to advanced workouts</li>
+                            <li><span class="tick">✔</span>Group challenges</li>
+                            <li><span class="tick">✔</span>All Resources</li> 
+                            <li><span class="tick">✔</span>Nutrition tracking</li>
+                            <li><span class="tick">✔</span>Trainer support</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="card-box3">
+                    <h2>Whats:Included</h2>
+                    <ul>
+                        <li><span class="tick">✔</span>Daily Guided Workouts</li>
+                        <li><span class="tick">✔</span>Nutrition & Meal Plans</li>
+                        <li><span class="tick">✔</span>Weekly Progress Tracking</li>
+                        <li><span class="tick">✔</span>Motivational Challenges</li>
+                        <li><span class="tick">✔</span>Expert Tips & Coaching</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <div class="payment-menu">
+            <div class="payment">
+                <p>Payment Selection</p>
+                <i class="fa-solid fa-angle-down" onclick="toggleMenu2()"></i>
+            </div>
+
+            <div class="dropdown2" id="dropdownMenu2">
+                <a href="#" class="card-payment"  onclick="showForm('credit')">
+                    <p>Credit card</p>
+                    <img src="fitness_image/credit.png" alt="credit">
+                </a>
+                <a href="#" class="card-payment">
+                    <p>Debit card</p>
+                    <img src="fitness_image/debit.jpg" alt="debit">
+                </a>
+                <a href="#" class="card-payment">
+                    <p>Google Pay</p>
+                    <img src="fitness_image/gpay.png" alt="Google pay">
+                </a>
+                <a href="#" class="card-payment">
+                    <p>UPI</p>
+                    <img src="fitness_image/upi.png" alt="UPI">
+                </a>
+            </div>
+        </div>
+
+        <div class="payment-form" id="creditForm">
+            <form class="form-container" id="contactForm">
+                <div class="form-label">
+                    <label>Card Holder Name</label>
+                    <input type="text" id="inputtext1"/>
+                </div>
+
+                <div class="form-label">
+                    <label>Card Number</label>
+                    <input type="number" id="inputtext2"/>
+                </div>
+
+                <div class="form-label">
+                    <label>Expiry Date</label>
+                    <input type="text" id="inputtext3"/>
+                </div>
+
+                <div class="form-label">
+                    <label>Cvv</label>
+                    <input type="password" id="inputtext4"/>
+                </div>
+                <button type="submit" id="proceedBtn" class="proceed-btn">Proceed</button>
+            </form>
+        </div>
+        <div id="successMessage" class="success-message">
+            <span class="symbol">✔</span>
+            <p>Payment done successfully!</p>
+            <p>Order has been placed</p>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <img src="fitness_image/logo.png" alt="logo of fitness website" class="footer-logo">
+
+            <div class="footer-section">
+                <h2>About Us</h2>
+                <ul>
+                    <li>Who We Are</li>
+                    <li>Our Mission</li>
+                    <li>How It Works</li>
+                    <li>Success</li>
+                    <li>Courses</li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h2>Quick Links</h2>
+                <ul>
+                    <li>Browse</li>
+                    <li>Packages</li>
+                    <li>Categories</li>
+                    <li>Support</li>
+                    <li>Blog</li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h2>Features</h2>
+                <ul>
+                    <li>HIIT</li>
+                    <li>Strength Yoga</li>
+                    <li>Cardio</li>
+                    <li>Cycling</li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h2>Contact & Social</h2>
+                <ul>
+                    <li>123 saik street, chennai, TN</li>
+                    <li>+91-7867980-688</li>
+                    <li>Fitness@Fitnesscenter.com</li>
+                </ul>
+            </div>
+
+            <img src="fitness_image/footer.png" alt="Dumbbells" class="footer-logo">
+        </div>
+
+        <div class="footer-container2">
+            <div class="footer-section1">
+                <p class="copyrights">&copy; 2025 Fitness center. All rights reserved.</p>
+                <p class="terms">Terms & Conditions | Privacy Policy</p>
+            </div>
+
+            <div class="social-icons">
+                <h2>Follow Us On:</h2>
+                <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                <a href="#"><i class="fa-brands fa-google"></i></a>
+                <a href="#"><i class="fab fa-facebook facebook-icon"></i></a>
+                <a href="#"><i class="fa-brands fa-square-twitter"></i></a>
+            </div>
+        </div>
+    </footer>
+
+
+    <script src="fitnessweb.js"></script>
+    <script>
+        document.getElementById('inputtext1').addEventListener('click', function() {
+            if (this.value === '') this.value = 'Amjath Althaf';
+        });
+
+        document.getElementById('inputtext2').addEventListener('click', function() {
+            if (this.value === '') this.value = '67635316313717171';
+        });
+
+        document.getElementById('inputtext3').addEventListener('click', function() {
+            if (this.value === '') this.value = '05/2029';
+        });
+
+        document.getElementById('inputtext4').addEventListener('click', function() {
+            if (this.value === '') this.value = '123';
+        });
+
+        const form = document.getElementById('contactForm');
+        const successMsg = document.getElementById('successMessage');
+
+        form.addEventListener('submit', (e) => {
+            e.preventDefault(); 
+            form.classList.add('fade-out'); 
+
+            setTimeout(() => {
+                form.style.display = 'none';
+                successMsg.classList.add('show'); 
+            }, 800);
+
+            setTimeout(() => {
+                window.location.href = "startprogram.html"; 
+            }, 1000);
+        });
+    </script>
+</body>
+</html>
